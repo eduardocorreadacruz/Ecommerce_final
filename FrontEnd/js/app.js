@@ -1,5 +1,5 @@
 // API Configuration
-const API_BASE = 'https://seu-projeto-railway.up.railway.app';
+const API_BASE = 'http://localhost:3000';
 
 // Global state
 let currentUser = null;
