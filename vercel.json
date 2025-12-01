@@ -1,0 +1,1 @@
+{"version": 2, "builds": [{"src": "FrontEnd/index.html", "use": "@vercel/static"}], "routes": [{"src": "/(.*)", "dest": "FrontEnd/$1"}, {"src": "/", "dest": "FrontEnd/index.html"}]}
